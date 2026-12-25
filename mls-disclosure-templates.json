@@ -1,0 +1,21 @@
+{
+  "guide": "US MLS Virtual Staging & Photo Enhancement Compliance Disclosure Templates",
+  "core_rules": [
+    "Always disclose virtually staged images in both the photo caption/watermark and public listing remarks.",
+    "Include at least one unaltered photo of the empty/original room alongside the virtually staged version.",
+    "Never alter permanent structural elements (walls, windows, ceiling height, electrical poles, neighboring buildings) or conceal physical defects.",
+    "Use realistic furniture scale matching true room dimensions."
+  ],
+  "disclosure_snippets": {
+    "short_caption": "Virtually staged for illustration purposes only; furniture and decor are not included.",
+    "mls_public_remarks": "Some interior images have been virtually staged to illustrate potential room layout and scale. Original unedited room photos are included in the listing gallery.",
+    "twilight_dusk_caption": "Digitally enhanced twilight exterior; property structure and landscaping remain unaltered.",
+    "declutter_caption": "Personal items digitally removed to show room space; permanent fixtures and finishes remain unchanged."
+  },
+  "recommended_image_specs": {
+    "min_width_px": 2048,
+    "aspect_ratio": "3:2 or 16:9",
+    "format": "JPEG / PNG (sRGB)"
+  },
+  "visual_tool": "https://furniastage.com/"
+}
